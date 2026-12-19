@@ -7,6 +7,12 @@
  */
 var ARTICLES_PRESSE = [
   {
+    journal: "ici Belfort-Montbéliard",
+    titre: "Antony a créé une application pour mettre en relation les amoureux des végétaux",
+    date: "2026-12-17",
+    lien: "https://www.ici.fr/emissions/les-comtois-qui-comptent/antony-a-cree-une-application-pour-mettre-en-relation-les-amoureux-des-vegetaux-7760300"
+  },
+  {
     journal: "Le Trois",
     titre: "Planteshop : une application pour échanger et vendre des plantes",
     date: "2026-12-07",
